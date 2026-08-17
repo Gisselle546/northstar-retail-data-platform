@@ -1,0 +1,32 @@
+[
+  {
+    "product_id": "P100",
+    "product_name": "Wireless Headphones",
+    "category": "Electronics",
+    "brand": "NorthSound"
+  },
+  {
+    "product_id": "P200",
+    "product_name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "brand": "NorthTech"
+  },
+  {
+    "product_id": "P300",
+    "product_name": "Standing Desk",
+    "category": "Home",
+    "brand": "NorthHome"
+  },
+  {
+    "product_id": "P400",
+    "product_name": "Desk Lamp",
+    "category": "Home",
+    "brand": "NorthHome"
+  },
+  {
+    "product_id": "P500",
+    "product_name": "Yoga Mat",
+    "category": "Fitness",
+    "brand": "NorthFit"
+  }
+]

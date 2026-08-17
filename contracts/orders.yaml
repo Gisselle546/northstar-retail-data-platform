@@ -1,0 +1,70 @@
+contract:
+  name: orders
+  version: 1.0.0
+
+  producer: commerce-engineering
+  consumer: northstar-platform
+
+  description: >
+    Daily order-line data used to calculate sales volume
+    and revenue performance.
+
+  source:
+    type: csv
+    delivery_frequency: daily
+
+  grain:
+    description: One row per order line.
+    business_key:
+      - order_id
+      - line_number
+
+  fields:
+    - name: order_id
+      type: string
+      required: true
+
+    - name: line_number
+      type: integer
+      required: true
+      minimum: 1
+
+    - name: order_timestamp
+      type: timestamp
+      required: true
+
+    - name: product_id
+      type: string
+      required: true
+
+    - name: quantity
+      type: integer
+      required: true
+      minimum: 1
+
+    - name: unit_price
+      type: decimal
+      required: true
+      minimum: 0
+
+    - name: status
+      type: string
+      required: true
+      allowed_values:
+        - COMPLETED
+        - CANCELLED
+        - PENDING
+
+  quality:
+    unique:
+      - order_id
+      - line_number
+
+    not_null:
+      - order_id
+      - line_number
+      - order_timestamp
+      - product_id
+      - quantity
+      - unit_price
+      - status

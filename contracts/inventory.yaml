@@ -1,0 +1,57 @@
+contract:
+  name: inventory
+  version: 1.0.0
+
+  producer: supply-chain-technology
+  consumer: northstar-data-platform
+
+  description: >
+    Product inventory snapshots used to analyze product
+    availability alongside revenue performance.
+
+  source:
+    type: rest_api
+
+  grain:
+    description: >
+      One row per product, warehouse, and captured snapshot.
+    business_key:
+      - snapshot_timestamp
+      - product_id
+      - warehouse_id
+
+  fields:
+    - name: snapshot_timestamp
+      type: timestamp
+      required: true
+
+    - name: product_id
+      type: string
+      required: true
+
+    - name: warehouse_id
+      type: string
+      required: true
+
+    - name: available_quantity
+      type: integer
+      required: true
+      minimum: 0
+
+    - name: reserved_quantity
+      type: integer
+      required: true
+      minimum: 0
+
+  quality:
+    unique:
+      - snapshot_timestamp
+      - product_id
+      - warehouse_id
+
+    not_null:
+      - snapshot_timestamp
+      - product_id
+      - warehouse_id
+      - available_quantity
+      - reserved_quantity

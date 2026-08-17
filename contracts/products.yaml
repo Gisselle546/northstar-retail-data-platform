@@ -1,0 +1,44 @@
+contract:
+  name: products
+  version: 1.0.0
+
+  producer: product-platform
+  consumer: northstar-data-platform
+
+  description: >
+    Product master data used to enrich order activity
+    with business-readable product and category information.
+
+  source:
+    type: rest_api
+
+  grain:
+    description: One row per product.
+    business_key:
+      - product_id
+
+  fields:
+    - name: product_id
+      type: string
+      required: true
+
+    - name: product_name
+      type: string
+      required: true
+
+    - name: category
+      type: string
+      required: true
+
+    - name: brand
+      type: string
+      required: false
+
+  quality:
+    unique:
+      - product_id
+
+    not_null:
+      - product_id
+      - product_name
+      - category

@@ -1,0 +1,37 @@
+[
+  {
+    "snapshot_timestamp": "2026-08-15T18:00:00-04:00",
+    "product_id": "P100",
+    "warehouse_id": "MIA-01",
+    "available_quantity": 20,
+    "reserved_quantity": 2
+  },
+  {
+    "snapshot_timestamp": "2026-08-15T18:00:00-04:00",
+    "product_id": "P200",
+    "warehouse_id": "MIA-01",
+    "available_quantity": 40,
+    "reserved_quantity": 3
+  },
+  {
+    "snapshot_timestamp": "2026-08-15T18:00:00-04:00",
+    "product_id": "P300",
+    "warehouse_id": "MIA-01",
+    "available_quantity": 25,
+    "reserved_quantity": 2
+  },
+  {
+    "snapshot_timestamp": "2026-08-15T18:00:00-04:00",
+    "product_id": "P400",
+    "warehouse_id": "MIA-01",
+    "available_quantity": 80,
+    "reserved_quantity": 4
+  },
+  {
+    "snapshot_timestamp": "2026-08-15T18:00:00-04:00",
+    "product_id": "P500",
+    "warehouse_id": "MIA-01",
+    "available_quantity": 2200,
+    "reserved_quantity": 5
+  }
+]
